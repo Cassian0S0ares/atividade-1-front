@@ -1,0 +1,11 @@
+{
+	"folders": [
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"IDX.agenticWorkspace": true,
+		"liveServer.settings.port": 5507
+	}
+}
